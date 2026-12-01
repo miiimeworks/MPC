@@ -86,7 +86,8 @@ MIIIMEProcessCloser
 > This Program was created with AutoIt. Some antivirus programs may incorrectly detect it as a virus.  
 > 본 프로그램은 AutoIt으로 제작되었습니다. 일부 백신이 바이러스로 오진 할 수 있습니다. 
 
-**File Checksum (SHA-256) :** `6a3ee6833f9006fd02fc28a993e3fd96bf0ffbb855ff3905b88a1fb0d2e0590d
+**File Checksum (SHA-256) :** `6a3ee6833f9006fd02fc28a993e3fd96bf0ffbb855ff3905b88a1fb0d2e0590d`  
+**Archive Password (False-positive prevention) :** `miiime.com`  
 
 ---
 
